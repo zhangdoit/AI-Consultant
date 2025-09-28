@@ -1,0 +1,12 @@
+{
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.home": "E:\\JDK17\\jdk-17.0.12",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "E:\\JDK17\\jdk-17.0.12",
+      "default": true
+    }
+  ]
+}

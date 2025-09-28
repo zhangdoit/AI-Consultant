@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ConsultantApplication<consultant>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.itheima.consultant.ConsultantApplication",
+            "projectName": "consultant",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

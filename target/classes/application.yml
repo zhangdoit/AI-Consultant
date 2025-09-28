@@ -1,0 +1,55 @@
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/volunteer?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 1234
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+# LangChain4j & AI模型配置
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api-key: ${API-KEY}
+      model-name: qwen-plus
+      log-requests: true
+      log-responses: true
+    streaming-chat-model:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api-key: ${API-KEY}
+      model-name: qwen-plus
+      log-requests: true
+      log-responses: true
+    embedding-model:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api-key: ${API-KEY}
+      model-name: text-embedding-v3
+      log-requests: true
+      log-responses: true
+      max-segments-per-batch: 10
+  community:
+    redis:
+      host: localhost
+      port: 6379
+
+# 日志等级
+logging:
+  level:
+    dev.langchain4j: debug
+
+
+
+# 爬虫相关参数
+webcrawler:
+  core-urls:
+    - https://jyt.henan.gov.cn/
+    - https://zs.whu.edu.cn/
+    - https://zsb.njupt.edu.cn/  # 新增南邮招生网（核心数据源）
+
